@@ -1,4 +1,4 @@
-s = "leetcode"
+s = input("Enter a string: ")
 
 for i in range(len(s)):
     if s.count(s[i]) == 1:
